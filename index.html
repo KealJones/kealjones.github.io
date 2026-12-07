@@ -30,6 +30,13 @@
 <link rel="stylesheet" href="css/clean.css">
 <link rel="stylesheet" href="css/retro.css">
 <script src="js/site.js" defer></script>
+<script>
+  // Page views (Beep's relay/views.ts, site "kealjones.com") and Cloudflare Web Analytics, on the live site only.
+  if (location.hostname === "kealjones.com") {
+    navigator.sendBeacon("https://site-views.kealjones.workers.dev/v", JSON.stringify({ site: "kealjones.com", path: location.pathname, ref: document.referrer }));
+  }
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b088411ca4e04d9db445ec3187b53f61"}'></script>
 </head>
 <body>
 <!--
