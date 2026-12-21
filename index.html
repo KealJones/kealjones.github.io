@@ -37,9 +37,12 @@
 <script src="js/site.js" defer></script>
 <script>
   // Page views (Beep's relay/views.ts, site "kealjones.com") and Cloudflare Web Analytics, on the live site only.
-  if (location.hostname === "kealjones.com") {
-    navigator.sendBeacon("https://site-views.kealjones.workers.dev/v", JSON.stringify({ site: "kealjones.com", path: location.pathname, ref: document.referrer }));
-  }
+  // Skipped in a browser where Beep's Settings → Privacy is off (same origin, so it covers this page too).
+  try {
+    if (location.hostname === "kealjones.com" && localStorage.getItem("beep:telemetry") !== "off") {
+      navigator.sendBeacon("https://site-views.kealjones.workers.dev/v", JSON.stringify({ site: "kealjones.com", path: location.pathname, ref: document.referrer }));
+    }
+  } catch {}
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b088411ca4e04d9db445ec3187b53f61"}'></script>
 </head>
