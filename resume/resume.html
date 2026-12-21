@@ -70,8 +70,8 @@
     <li>Drove Agent Studio, Workiva's AI agent builder, from scaffold to its customer early-access launch at Amplify 2026 (Sep 14–16), through five design pivots, working across agent design, backend and frontend.</li>
     <li>Designed the builder agent from scratch: the system prompt and loop that turn a short description into a step-by-step workflow on a live canvas, with two-way sync so the agent and the user always edit the same state.</li>
     <li>Built a headless compiler agent that validates each generated workflow (real, runnable tools), streams per-check status to the UI, and compiles it into a config anyone in the org can run.</li>
-    <li>Moved the client onto the company's shared AI client two weeks before launch, building the missing pieces upstream instead of forking; my status component now renders the status rows in the company-wide assistant.</li>
-    <li>Proposed frontend-defined client tools for the agent backend, then built the schema generation, CI version guard and render contract that other teams' tool cards now reuse.</li>
+    <li>Added client-side tool support to the shared agent backend and contributed it to every repo on it; teams adopted it for their own tools, replacing server-side Python tools and faked JSON with real, schema-validated tool calls.</li>
+    <li>Moved Agent Studio onto the org's shared AI chat package two weeks before launch, building the missing pieces upstream, and merged the chat team's four copies of its status indicator into one shared component now used company-wide.</li>
     <li>Traced early-access session hangs (parallel tool calls, mid-approval disconnects) to root causes in another team's Python agent service, and shipped the human-in-the-loop fixes that made every agent on the platform more reliable.</li>
   </ul>
   <p class="sub" style="margin-block-start:5pt">Design system and frontend platform</p>
