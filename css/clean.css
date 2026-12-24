@@ -141,6 +141,8 @@ html[data-style="clean"] h2::after {
   background: var(--red); box-shadow: 0 7px 0 -1px var(--mustard);
 }
 html[data-style="clean"] .entry + .entry { margin-block-start: 1.75rem; }
+html[data-style="clean"] .gallery .entry { margin: 0; }
+html[data-style="clean"] .gallery img { border-radius: 4px; }
 html[data-style="clean"] h3 { font: 400 1.25rem/1.25 "Young Serif", Georgia, serif; margin: 0 0 .25rem; }
 html[data-style="clean"] .meta { color: var(--soft); font-style: italic; margin-block-end: .4rem; }
 html[data-style="clean"] .go { margin-block-start: .15rem; }

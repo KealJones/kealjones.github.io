@@ -26,6 +26,9 @@ p { margin: 0 0 .6rem; }
 .entry ul { margin: 0; padding-inline-start: 1.25rem; }
 .entry li + li { margin-block-start: .3rem; }
 
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem 1.75rem; margin-block-start: 1.25rem; }
+.gallery img { display: block; inline-size: 100%; block-size: auto; margin-block-end: .9rem; }
+
 /* Decoration that only the 1999 look uses */
 .retro-only { display: none; }
 html[data-style="retro"] .retro-only { display: revert; }
